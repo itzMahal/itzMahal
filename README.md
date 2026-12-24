@@ -18,7 +18,7 @@
 
 Hi, I'm **Chinmay Mahal** — a Full-Stack Developer who enjoys turning ideas into practical, end-to-end applications. I work mainly with **Java, Spring Boot, and SQL**, and I care about writing clean, reliable code and building experiences that feel effortless to use.
 
-- 🔭 Currently building real-world projects and levelling up my **backend development** skills
+- 🔭 Currently building real-world projects and leveling up my **backend development** skills
 - 🌱 Exploring **REST APIs, databases, and modern full-stack workflows**
 - 🧩 Enjoy solving problems — from data models and SQL queries to pixel-level UI details
 - 🤝 Open to collaborating on **open-source and interesting side projects**
